@@ -1,0 +1,8 @@
+---
+- name: Web Server Setup
+  hosts: web
+  become: yes
+
+  roles:
+    - git
+    - nginx
